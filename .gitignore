@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# offline databases and saved package lists can be large or contain host details
+debvulnscan.db
+debvulnscan.db.part
+debvulnscan-packages-*.txt
